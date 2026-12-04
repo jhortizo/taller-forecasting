@@ -1,0 +1,15 @@
+[project]
+name = "taller-forecasting"
+version = "0.1.0"
+description = "Materiales del taller de forecasting"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "plotly",
+    "scikit-learn",
+    "statsmodels",
+]
+
+[dependency-groups]
+dev = ["jupyterlab"]

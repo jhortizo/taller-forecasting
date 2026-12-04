@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+build/
+*.pptx
+CLAUDE.md
+SYSTEMS.md
+GUION.md
+anim/
+scripts/
+data/UCI_bike_sharing_README.txt
